@@ -1,1 +1,0 @@
-[Hier ist die Website](https://jungschar.github.io/)
