@@ -1,0 +1,5 @@
+- [A kaputt](https://jungschar.github.io/spiele/a-kaputt)
+- [Catch the color](https://jungschar.github.io/spiele/catch-the-color)
+- [Fahne klauen](https://jungschar.github.io/spiele/fahne-klauen)
+- [Stratego](https://jungschar.github.io/spiele/stratego)
+- [Tag der Erfinder](https://jungschar.github.io/spiele/tag-der-erfinder)
